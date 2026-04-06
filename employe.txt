@@ -1,0 +1,8 @@
+12,Pranav Wani,Analyst,34000
+13,Vaibhav Wani,Admin,45000
+14,Mayur Wani,HR,7821
+16,Pratik,Analyst,5000
+17,abc,Media,8976
+18,Tejas Wani,Admin,9087
+19,Kartik,Analyst,1234
+20,Rushikesh,Analyst,2345
